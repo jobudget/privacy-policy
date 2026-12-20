@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service | ROS Reborn Ticket Support</title>
+<meta name="description" content="Terms of Service for the ROS Reborn Ticket Support Discord application.">
+<style>
+:root{
+  --bg:#070b17;
+  --bg-2:#0b1226;
+  --card:#101a33;
+  --card-hi:#152246;
+  --line:#22305a;
+  --blue:#2f5fe0;
+  --blue-soft:#7ea0ff;
+  --red:#e0243a;
+  --red-soft:#ff6b7d;
+  --text:#e6ebf7;
+  --muted:#a2adc9;
+  --white:#fff;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{
+  margin:0;
+  background:
+    radial-gradient(900px 500px at 12% -10%, rgba(47,95,224,.22), transparent 60%),
+    radial-gradient(800px 480px at 100% 0%, rgba(224,36,58,.16), transparent 60%),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.7;
+  font-size:1.0625rem;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue-soft);text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
+a:hover{color:var(--white)}
+:focus-visible{outline:2px solid var(--blue-soft);outline-offset:3px;border-radius:6px}
+
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+
+.hero{padding:64px 0 36px}
+.flag{
+  width:64px;height:44px;border-radius:8px;overflow:hidden;position:relative;
+  background:linear-gradient(to bottom,var(--blue) 50%,var(--red) 50%);
+  box-shadow:0 8px 24px rgba(0,0,0,.45);
+  margin-bottom:24px;
+}
+.flag::before{content:"";position:absolute;inset:0;background:var(--white);clip-path:polygon(0 0,62% 50%,0 100%)}
+.flag::after{content:"";position:absolute;left:9px;top:50%;width:9px;height:9px;margin-top:-4.5px;background:var(--red);border-radius:50%}
+.app-name{margin:0 0 6px;color:var(--blue-soft);font-weight:600;font-size:1rem;letter-spacing:.01em}
+h1{margin:0 0 16px;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.08;font-weight:800;letter-spacing:-.03em;color:var(--white)}
+.lede{margin:0;max-width:60ch;color:var(--muted);font-size:1.15rem}
+.meta{margin-top:22px;display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.9rem;background:rgba(16,26,51,.6)}
+.tricolor{height:4px;border:0;margin:38px 0 0;border-radius:4px;background:linear-gradient(90deg,var(--blue) 0 38%,var(--white) 38% 62%,var(--red) 62% 100%)}
+
+.toc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;margin:30px 0 28px}
+.toc h2{margin:0 0 14px;font-size:1.05rem;color:var(--white)}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 18px;counter-reset:t}
+.toc li{counter-increment:t;padding:0}
+.toc li::before{display:none}
+.toc a{display:block;padding:7px 10px;border-radius:10px;color:var(--text);text-decoration:none;font-size:.97rem;transition:background .2s,color .2s,transform .2s}
+.toc a::before{content:counter(t) ".";display:inline-block;width:1.9em;color:var(--blue-soft);font-weight:700}
+.toc a:hover{background:var(--card-hi);color:var(--white);transform:translateX(4px)}
+
+main{padding-bottom:40px}
+section{
+  background:linear-gradient(180deg,var(--card),var(--bg-2));
+  border:1px solid var(--line);border-left:4px solid var(--blue);
+  border-radius:20px;padding:30px 32px;margin:0 0 20px;
+  transition:border-color .25s,transform .25s,box-shadow .25s;
+}
+section:nth-of-type(even){border-left-color:var(--red)}
+section:hover{border-color:#34478a;transform:translateY(-2px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+section h2{margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:1.5rem;line-height:1.25;letter-spacing:-.01em;color:var(--white)}
+section h2 span{color:var(--blue-soft);margin-right:.35em}
+section:nth-of-type(even) h2 span{color:var(--red-soft)}
+p{margin:0 0 14px}
+p:last-child{margin-bottom:0}
+ul{margin:0 0 14px;padding:0;list-style:none}
+ul:last-child{margin-bottom:0}
+li{position:relative;padding:4px 0 4px 26px}
+li::before{content:"";position:absolute;left:4px;top:.95em;width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 3px rgba(47,95,224,.2)}
+section:nth-of-type(even) li::before{background:var(--red);box-shadow:0 0 0 3px rgba(224,36,58,.2)}
+.callout{margin-top:16px;padding:16px 18px;border-radius:14px;background:rgba(224,36,58,.09);border:1px solid rgba(224,36,58,.4)}
+.callout strong{color:var(--white)}
+.callout.info{background:rgba(47,95,224,.12);border-color:rgba(126,160,255,.4)}
+
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:.92rem;text-align:center}
+footer p{margin:0 0 8px}
+
+@media (max-width:640px){
+  body{font-size:1rem}
+  .hero{padding:44px 0 24px}
+  section{padding:22px 20px;border-radius:16px}
+  section h2{font-size:1.3rem}
+  .toc{padding:20px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+  section:hover,.toc a:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap hero">
+  <div class="flag" role="img" aria-label="Flag-inspired emblem"></div>
+  <p class="app-name">ROS Reborn Ticket Support</p>
+  <h1>Terms of Service</h1>
+  <p class="lede">The rules for using the ROS Reborn Ticket Support Discord bot. Please read them before opening a ticket.</p>
+  <span class="meta">Last updated: December 20, 2026</span>
+  <hr class="tricolor">
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#acceptance">Acceptance of Terms</a></li>
+      <li><a href="#service">About the Service</a></li>
+      <li><a href="#eligibility">Eligibility</a></li>
+      <li><a href="#conduct">Acceptable Use</a></li>
+      <li><a href="#tickets">Tickets and Your Content</a></li>
+      <li><a href="#staff">Staff and Support Decisions</a></li>
+      <li><a href="#privacy">Privacy</a></li>
+      <li><a href="#availability">Availability and Changes</a></li>
+      <li><a href="#termination">Suspension and Termination</a></li>
+      <li><a href="#disclaimer">Disclaimers</a></li>
+      <li><a href="#liability">Limitation of Liability</a></li>
+      <li><a href="#changes">Changes to These Terms</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section id="acceptance">
+      <h2><span>1.</span>Acceptance of Terms</h2>
+      <p>These Terms of Service ("Terms") govern your use of ROS Reborn Ticket Support (the "Bot"), a Discord application operated by the ROS Reborn community team ("we", "us"). By interacting with the Bot or opening a support ticket, you agree to these Terms.</p>
+      <p>If you do not agree, please do not use the Bot.</p>
+    </section>
+
+    <section id="service">
+      <h2><span>2.</span>About the Service</h2>
+      <p>The Bot lets players open support tickets, and helps ROS Reborn staff assign, track, transfer, and close them. It may also record staff availability and collect ratings and feedback after a ticket is closed.</p>
+      <p>The Bot is a support tool for the ROS Reborn community. It is provided free of charge.</p>
+    </section>
+
+    <section id="eligibility">
+      <h2><span>3.</span>Eligibility</h2>
+      <p>You must meet the minimum age required by Discord and follow the <a href="https://discord.com/terms" target="_blank" rel="noopener noreferrer">Discord Terms of Service</a> and Community Guidelines at all times. You are responsible for activity on your own Discord account.</p>
+    </section>
+
+    <section id="conduct">
+      <h2><span>4.</span>Acceptable Use</h2>
+      <p>When using the Bot, you agree not to:</p>
+      <ul>
+        <li>Open false, duplicate, or spam tickets, or abuse the ticket system</li>
+        <li>Harass, threaten, or disrespect staff or other players</li>
+        <li>Post illegal, hateful, sexually explicit, or otherwise harmful content</li>
+        <li>Impersonate staff, administrators, or other users</li>
+        <li>Attempt to exploit, disrupt, reverse engineer, or gain unauthorized access to the Bot or its data</li>
+        <li>Use the Bot to break Discord's rules or the rules of the ROS Reborn community</li>
+      </ul>
+      <div class="callout">
+        <strong>Protect your account.</strong> Never share passwords, OTPs, recovery codes, or other login credentials, payment card or bank details, or government ID numbers in a ticket. Staff will never ask you for them.
+      </div>
+    </section>
+
+    <section id="tickets">
+      <h2><span>5.</span>Tickets and Your Content</h2>
+      <p>You are responsible for the messages and information you submit in a ticket. You confirm that you have the right to share it and that it is accurate to the best of your knowledge.</p>
+      <p>You give us permission to store and use your ticket content, and to share it with authorized ROS Reborn administrators and support personnel, only to provide support, keep records, and investigate misuse. Tickets are not private from authorized staff.</p>
+    </section>
+
+    <section id="staff">
+      <h2><span>6.</span>Staff and Support Decisions</h2>
+      <p>Tickets are handled by volunteer or appointed staff, and response times depend on staff availability. We do not guarantee a response within any specific time or a particular outcome.</p>
+      <p>Decisions made by ROS Reborn administrators about tickets, assignments, and closures are final unless an administrator agrees to review them.</p>
+    </section>
+
+    <section id="privacy">
+      <h2><span>7.</span>Privacy</h2>
+      <p>How we handle your information is described in our <a href="index.html">Privacy Policy</a>, which forms part of these Terms.</p>
+    </section>
+
+    <section id="availability">
+      <h2><span>8.</span>Availability and Changes</h2>
+      <p>The Bot may be unavailable from time to time because of maintenance, updates, errors, or issues outside our control, including Discord outages. We may change, limit, or discontinue any feature of the Bot at any time.</p>
+    </section>
+
+    <section id="termination">
+      <h2><span>9.</span>Suspension and Termination</h2>
+      <p>We may restrict, suspend, or block your access to the Bot, close your tickets, or remove you from the ticket system at any time if we believe you have broken these Terms or the community rules. You may stop using the Bot at any time.</p>
+    </section>
+
+    <section id="disclaimer">
+      <h2><span>10.</span>Disclaimers</h2>
+      <p>The Bot is provided "as is" and "as available", without warranties of any kind, whether express or implied. We do not promise that the Bot will be uninterrupted, error-free, or secure, or that support requests will always be resolved.</p>
+    </section>
+
+    <section id="liability">
+      <h2><span>11.</span>Limitation of Liability</h2>
+      <p>To the fullest extent permitted by law, ROS Reborn, its administrators, and its support personnel are not liable for any indirect, incidental, or consequential damages, or for loss of data, accounts, or in-game items, arising from your use of or inability to use the Bot.</p>
+    </section>
+
+    <section id="changes">
+      <h2><span>12.</span>Changes to These Terms</h2>
+      <p>We may update these Terms from time to time. When we do, we will update the "Last updated" date at the top of this page. Continued use of the Bot after a change means you accept the updated Terms.</p>
+    </section>
+
+    <section id="contact">
+      <h2><span>13.</span>Contact</h2>
+      <p>For questions about these Terms, reach the ROS Reborn administrators through the official ROS Reborn Discord server.</p>
+      <div class="callout info">Please do not post personal or sensitive information in public channels. Open a support ticket or message an administrator instead.</div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><a href="index.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html">Terms of Service</a></p>
+    <p>&copy; 2026 ROS Reborn. All rights reserved. ROS Reborn Ticket Support is not affiliated with Discord Inc.</p>
+  </div>
+</footer>
+
+</body>
+</html>
